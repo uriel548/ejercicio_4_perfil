@@ -1,0 +1,179 @@
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color:rgb(255, 255, 255);
+    font-family: Arial, Helvetica, sans-serif;
+   font-size: 25px;
+   text-align: justify;
+   box-sizing: border-box;
+}
+header {
+   background: linear-gradient(180deg,#2c3e50,#000000);
+   border: 3px solid black;
+   padding: 25px;
+    
+}
+.menu-navegacion {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    position: relative;
+    
+}
+.hamburgesa{
+    display: none;
+    cursor: pointer;
+    font-size: 30px;
+    color: white;
+}
+.enlaces-menu{
+    display: flex;
+    gap: 20px;
+}
+.titulo {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color:white;
+    font-size: 40px;
+    font-weight: 800;
+    text-align: center;    
+}
+a {
+    text-decoration: none;
+    font-size: 23px;
+    color:white;
+}
+a:hover {
+    color: #33393c;
+}
+.dato-importante {
+    color: royalblue;
+    font-weight: bold;
+}
+#foto-principal {
+    width:  200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    
+
+}
+.perfil-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin: 30px 30px 60px 30px;
+    padding: 20px;
+}
+#nombre-principal{
+    color: blue;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+                
+}
+.lista-datos {
+    text-align: left;
+    font-size: 25px;
+}
+.boton-cre{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-top: 30px; 
+    
+}
+.boton-contacto{
+    background-color: #4a69bd;
+    color:white;
+    padding: 13px;
+    border-radius: 15px;
+    
+}
+footer {
+    background-color: #000000;
+    box-sizing: border-box;
+    color: white;
+    width: 100%;
+    padding: 50px 20px;
+    text-align: center;
+    text-shadow: #333;
+    margin-top: auto;
+}   
+       
+@media (max-width:768px){
+    body{
+        padding: 5px;
+    }
+    .hamburgesa{
+        display: block;
+        position: relative;
+        z-index: 2000;
+        cursor: pointer;
+        transition: 0.03s ease;
+    }
+    .enlaces-menu{
+        display: flex;
+        flex-direction: column;
+        background-color: #1a1a1a;
+        position: fixed;
+        top: 0;
+        right: 0;
+       
+        height: 100vh;
+        padding-top: 100px;
+
+        z-index: 1000;
+        transform: translate(100%);
+
+        transition: transform 0.4s ease;
+    }
+    .enlaces-menu.active, .hamburgesa{
+        color: #ffc00f;
+    }
+    .enlaces-menu.active{
+        transform: translateX(0);
+    }
+    .enlaces-menu a {
+        padding: 20px;
+        text-align: left;
+        width: 100%;
+        border-bottom: 3px solid gray;
+        margin-top: 0;
+    }
+    .perfil-container{
+        width: 95%;
+        margin: 10px auto;
+        padding: 15px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    #foto-principal{
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+    .titulo{
+        font-size: 28px;
+    }
+    .lista-datos{
+        width: 100%;
+        font-size: 17px;
+        text-align: center;
+    }
+    .boton-cre, .boton-contacto{
+        width: 90%;
+        margin-top: 10px 0;
+    }
+   
+    footer{
+        padding: 20px 10px;
+    }
+}

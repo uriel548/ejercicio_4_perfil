@@ -1,0 +1,207 @@
+*{
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    background-color:rgb(255, 255, 255);
+    font-family: Arial, Helvetica, sans-serif;
+   font-size: 20px;
+   text-align: justify;
+    
+}
+header {
+   background: linear-gradient(180deg,#2c3e50,#000000);
+  
+   border: 3px solid black;
+   padding: 25px;
+    
+}
+.menu-navegacion {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    position: relative;
+    
+}
+.hamburgesa{
+    display: none;
+    cursor: pointer;
+    font-size: 30px;
+    color: white;
+}
+.enlaces-menu{
+    display: flex;
+    gap: 20px;
+}
+
+a {
+    text-decoration: none;
+    font-size: 23px;
+    color:white;
+}
+a:hover {
+    color: #33393c;
+}
+.titulo {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color:white;
+    font-size: 40px;
+    font-weight: 800;
+    text-align: center;    
+}
+p {
+
+    text-align: justify;
+    padding: 30px;  
+     
+}
+
+.proy {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 40px 50px;
+    justify-content: space-between;
+   
+}
+.proy-card {
+    display: flex;
+    flex-direction: column;
+    width: 100%; /*coloque un ancho del 100% para abarcar todo el espacio disponible*/
+    flex: 0 0 48%;
+    border: 5px solid gray;
+    background-color: rgba(198, 198, 213, 0.919);
+    overflow: hidden;
+    align-items: center;
+    padding: 20px;
+}
+.card-img {
+    width: 350px;
+    height: 350px;
+}
+.proy-ambiental .card-img {
+    background-image: url(temp.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    
+}
+.proy-otro .card-img {
+
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-right: 20px;
+    margin-bottom: 10px;
+
+}
+.card-texto {
+    flex: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+h2 {
+    color: blue;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 30px;
+    padding: 30px;
+}
+.list {
+    color: cornflowerblue;
+    font-size: 27px;
+    padding: 30px;
+}
+footer {
+    background-color: #000000;
+    box-sizing: border-box;
+    color: white;
+    width: 100%;
+    padding: 50px 20px;
+    text-align: center;
+    text-shadow: #333;
+    margin-top: 50px;
+}
+
+@media (max-width:768px){
+    body{
+        padding: 4px;
+    }
+    .hamburgesa{
+        display: block;
+        position: relative;
+        z-index: 2000;
+        cursor: pointer;
+        transition: 0.03s ease;
+    }
+    .enlaces-menu{
+        display: flex;
+        flex-direction: column;
+        background-color: #1a1a1a;
+        position: fixed;
+        top: 0;
+        right: 0;
+       
+        height: 100vh;
+        padding-top: 100px;
+
+        z-index: 1000;
+        transform: translate(100%);
+
+        transition: transform 0.4s ease;
+    }
+    .enlaces-menu.active, .hamburgesa{
+        color: #ffc00f;
+    }
+    .enlaces-menu.active{
+        transform: translateX(0);
+    }
+    .enlaces-menu a {
+        padding: 20px;
+        text-align: left;
+        width: 100%;
+        border-bottom: 3px solid gray;
+        margin-top: 0;
+    }
+    .perfil-container{
+        width: 95%;
+        margin: 10px auto;
+        padding: 15px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    h2,h3{
+        font-size: 22px;
+        padding: 10px;
+    }
+    .proy{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin: 20px 10px;
+        gap: 20px;
+
+    }
+    .proy-card{
+        width: 100%;
+        flex: 1 1 100%;
+        padding: 15px;
+    }
+    .card-img {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+        aspect-ratio: 1 / 1;
+    }
+    .list{
+        font-size: 18px;
+        padding: 10px;
+    }
+    footer{
+        padding: 20px 10px;
+    }
+}
